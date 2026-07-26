@@ -1,0 +1,10 @@
+# This public repository contains documentation only.
+.DS_Store
+Thumbs.db
+*.env
+.env*
+*.key
+*.pem
+credentials*
+secrets*
+token*
